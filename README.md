@@ -4,7 +4,7 @@
 ready-to-post 9:16 reel or a 16:9 client promo. You never open an editor: you drop your clips, review a phone copy,
 give notes, and every revision is a re-render of about two minutes.
 
-Built and maintained by **[Nayamul Roni](https://nayamulroni.com)**, Digital Product Engineer.
+Built and maintained by **[Nayamul Roni](https://nayamulroni.com)**, Software Engineer.
 
 ## What it can do
 
