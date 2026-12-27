@@ -86,12 +86,14 @@ deliver. You get a 720p phone copy and the full-quality render, and every versio
 
 - **Bangla edition, landscape mode, cross-platform setup and no-GPU rendering:**
   Nayamul Roni, [nayamulroni.com](https://nayamulroni.com)
-- **Based on** [video-edit](https://github.com/tenfoldmarc/video-edit-skill) by @tenfoldmarc, which this skill
-  extends
+- **Inspired by** [video-edit](https://github.com/tenfoldmarc/video-edit-skill) by @tenfoldmarc
 - **Speech model:** OmiKhan/bangla-asr-whisper-medium-ct2 (Apache-2.0)
 - **Rendering:** HyperFrames
 - **Fonts:** SIL Open Font License 1.1, see `assets/template/assets/fonts/OFL.txt`
 - **Sound effects:** Pixabay Content License, downloaded at setup and not stored in this repo
+
+These credits live in this repo only. Nothing is added to your videos: no watermark, no "made with" line and no
+author credit in any render.
 
 ## Contact
 

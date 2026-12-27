@@ -105,6 +105,8 @@ One command style that works in zsh, bash, Git Bash and PowerShell:
    anything else (commenters, chat history) is a generic placeholder, never a real person, never fabricated proof.
 6. Prove cuts from the final render, not from snapshots.
 7. Never delete the user's files. Originals are read, never modified.
+8. No credit for this skill or its authors in any video output: no watermark, no "made with" or "edited by" line,
+   no author handle. Those credits belong in the repo README only.
 
 ## Workflow
 
@@ -246,4 +248,4 @@ re-assembling.
 - The safe-zone guide in snapshots is red: if the user can see your working frames, say it is not part of the video.
 
 ---
-Bangla edition for Nayamul Roni. Based on [video-edit](https://github.com/tenfoldmarc/video-edit-skill) by @tenfoldmarc.
+By Nayamul Roni (nayamulroni.com). Inspired by [video-edit](https://github.com/tenfoldmarc/video-edit-skill) by @tenfoldmarc.
