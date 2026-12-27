@@ -1,0 +1,21 @@
+@font-face{font-family:'Caveat';font-style:normal;font-weight:600;font-display:block;src:url('Caveat-600-normal.woff2') format('woff2');}
+@font-face{font-family:'Instrument Serif';font-style:italic;font-weight:400;font-display:block;src:url('InstrumentSerif-400-italic.woff2') format('woff2');}
+@font-face{font-family:'Inter';font-style:normal;font-weight:500;font-display:block;src:url('Inter-500-normal.woff2') format('woff2');}
+@font-face{font-family:'Inter';font-style:normal;font-weight:600;font-display:block;src:url('Inter-600-normal.woff2') format('woff2');}
+@font-face{font-family:'Inter Tight';font-style:normal;font-weight:800;font-display:block;src:url('InterTight-800-normal.woff2') format('woff2');}
+@font-face{font-family:'Inter Tight';font-style:normal;font-weight:900;font-display:block;src:url('InterTight-900-normal.woff2') format('woff2');}
+@font-face{font-family:'JetBrains Mono';font-style:normal;font-weight:500;font-display:block;src:url('JetBrainsMono-500-normal.woff2') format('woff2');}
+@font-face{font-family:'DM Serif Display';font-style:italic;font-weight:400;font-display:block;src:url('DMSerifDisplay-400-italic.woff2') format('woff2');}
+@font-face{font-family:'DM Serif Display';font-style:normal;font-weight:400;font-display:block;src:url('DMSerifDisplay-400-normal.woff2') format('woff2');}
+@font-face{font-family:'Montserrat';font-style:normal;font-weight:500;font-display:block;src:url('Montserrat-500-normal.woff2') format('woff2');}
+@font-face{font-family:'Montserrat';font-style:normal;font-weight:600;font-display:block;src:url('Montserrat-600-normal.woff2') format('woff2');}
+/* Bangla: these sit behind the Latin fonts in every font-family list, so mixed Bangla + English lines just work */
+@font-face{font-family:'Anek Bangla';font-style:normal;font-weight:800;font-display:block;src:url('AnekBangla-800-normal.woff2') format('woff2');unicode-range:U+0951-0952,U+0964-0965,U+0980-09FF,U+200C-200D,U+20B9,U+25CC;}
+@font-face{font-family:'Hind Siliguri';font-style:normal;font-weight:500;font-display:block;src:url('HindSiliguri-500-normal.woff2') format('woff2');unicode-range:U+0951-0952,U+0964-0965,U+0980-09FF,U+200C-200D,U+20B9,U+25CC;}
+@font-face{font-family:'Hind Siliguri';font-style:normal;font-weight:600;font-display:block;src:url('HindSiliguri-600-normal.woff2') format('woff2');unicode-range:U+0951-0952,U+0964-0965,U+0980-09FF,U+200C-200D,U+20B9,U+25CC;}
+@font-face{font-family:'Galada';font-style:normal;font-weight:400;font-display:block;src:url('Galada-400-normal.woff2') format('woff2');unicode-range:U+0951-0952,U+0964-0965,U+0980-09FF,U+200C-200D,U+20B9,U+25CC;}
+@font-face{font-family:'Noto Serif Bengali';font-style:normal;font-weight:800;font-display:block;src:url('NotoSerifBengali-800-normal.woff2') format('woff2');unicode-range:U+0951-0952,U+0964-0965,U+0980-09FF,U+200C-200D,U+20B9,U+25CC;}
+@font-face{font-family:'Bricolage Grotesque';font-style:normal;font-weight:600;font-display:block;src:url('Bricolage-600-normal.woff2') format('woff2');}
+@font-face{font-family:'Bricolage Grotesque';font-style:normal;font-weight:800;font-display:block;src:url('Bricolage-800-normal.woff2') format('woff2');}
+@font-face{font-family:'Baloo Da 2';font-style:normal;font-weight:600;font-display:block;src:url('BalooDa2-600-normal.woff2') format('woff2');unicode-range:U+0951-0952,U+0964-0965,U+0980-09FF,U+200C-200D,U+20B9,U+25CC;}
+@font-face{font-family:'Baloo Da 2';font-style:normal;font-weight:800;font-display:block;src:url('BalooDa2-800-normal.woff2') format('woff2');unicode-range:U+0951-0952,U+0964-0965,U+0980-09FF,U+200C-200D,U+20B9,U+25CC;}

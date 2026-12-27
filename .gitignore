@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.venv/
+node_modules/
+config.json
+.platform.json
+.DS_Store
+assets/template/assets/sfx/*.mp3
